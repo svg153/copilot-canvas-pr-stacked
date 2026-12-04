@@ -88,8 +88,8 @@ Tag pushes (`v*`) run `.github/workflows/release.yml`, which syntax-checks the e
 and creates a GitHub release with generated notes:
 
 ```powershell
-git tag v0.1.0
-git push origin v0.1.0
+git tag vX.Y.Z
+git push origin vX.Y.Z
 ```
 
 CI (`.github/workflows/ci.yml`) runs `node --check` on every `.mjs` on each push/PR.
