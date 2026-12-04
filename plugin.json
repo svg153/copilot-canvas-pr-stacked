@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pr-stacked",
   "description": "Canvas extension for GitHub Copilot: a visual DAG of stacked pull requests. Maps branch dependencies (base/head), groups PRs into connected-component stacks, and computes a recommended merge order — so you always know which PR to merge first.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": {
     "name": "Sergio Valverde",
     "url": "https://github.com/svg153"
