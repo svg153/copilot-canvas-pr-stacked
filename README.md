@@ -95,3 +95,12 @@ git push origin vX.Y.Z
 CI (`.github/workflows/ci.yml`) runs `node --check` on every `.mjs` on each push/PR.
 
 MIT licensed.
+
+[![CI](https://github.com/svg153/copilot-canvas-pr-stacked/actions/workflows/ci.yml/badge.svg)](https://github.com/svg153/copilot-canvas-pr-stacked/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  C[Canvas changes] --> P[Stacked PRs] --> R[Review chain] --> M[Merge order]
+```
